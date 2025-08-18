@@ -61,6 +61,7 @@ Acesse: http://localhost:8501
 ---
 ## Estrutura
 
+```bash
 asimov-perplexity-local/
 ├── graph.py         # Workflow principal (LangGraph + Streamlit)
 ├── schemas.py       # Modelos Pydantic
@@ -69,6 +70,7 @@ asimov-perplexity-local/
 ├── .env             # Chaves de API (criado pelo usuário)
 ├── .gitignore
 └── README.md
+```
 
 ---
 ## ⚙️ Configuração
